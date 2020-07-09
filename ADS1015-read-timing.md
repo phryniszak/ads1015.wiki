@@ -1,4 +1,4 @@
-To read ADS1015 adc conversion result we need to transaction with: 
+To read ADS1015 adc conversion result we need I2C bus transaction with: 
 - slave address (write 8 bits)
 - pointer (write 8 bits)
 - value (read 16 bits)
