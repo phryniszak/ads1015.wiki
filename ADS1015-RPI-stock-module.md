@@ -11,7 +11,7 @@ In kernel 4.19 there are two kernel modules with *ads1015* aliases and in result
     [ 21.076265] Error: Driver 'ads1015' is already registered, aborting...
     [ 21.238670] Error: Driver 'ads1015' is already registered, aborting...
 
-We can fix this by removing ads1015.ko or by blacklisting:
+We can fix this by removing ads1015.ko and leaving ti-ads1015.ko or by blacklisting:
 
     $ sudo sh -c "echo blacklist ads1015 > /etc/modprobe.d/blacklist-ads1015.conf"
 
