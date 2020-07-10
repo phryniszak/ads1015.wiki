@@ -3,7 +3,7 @@ To load iio ADS1015 kernel module we have to add overlay to config.txt
     # ads1015
     dtoverlay=ads1015
 
-In kernel 4.19 there are two kernel modules with *ads1015* aliases and in result kernel tries to load both of them. One is for *hw* and second for *iio* interface. We are interested in *iio* module.
+In kernel 4.19 there are two kernel modules with *ads1015* aliases and in result kernel tries to load both of them. One is for *hw* and second for [iio](https://wiki.analog.com/software/linux/docs/iio/iio) interface. We are interested in *iio* module.
 
     [ 19.948873] ads1015 1-0048: hwmon_device_register() is deprecated. Please convert the driver to use hwmon_device_register_with_info().
     [ 20.323253] Error: Driver 'ads1015' is already registered, aborting...
