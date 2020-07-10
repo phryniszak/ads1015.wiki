@@ -70,3 +70,5 @@ Now lets try to change PGA scale. Available scales we can see in *scale_availabl
 To change it we have to login as root:
 
     # echo 0.125 > /sys/bus/iio/devices/iio:device0/in_voltage0_scale
+
+The same way we can experiment with sampling frequency
