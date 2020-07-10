@@ -9,4 +9,4 @@ Subsequent reading can be faster:
 
 ![ADS1015 I2C read sequence](https://github.com/phryniszak/ads1015/raw/master/images/ADS1015_read_seq.png)
 
-With maximum speed 3300 ksps we need minimum speed (8+8+16)*3300=106 kbit/s and with shorter transaction (8+16)*3300=79 kbit/s. We can see that Standard I2C speed 100 kbit/s is to slow and more suitable is 400 kbit/s in the Fast-mode or 1 Mbit/s in Fast-mode Plus. ADS1015 can work with speed up to 3 Mbit/s.
+With maximum speed 3300 sps we need minimum speed (8+8+16)*3300=106 kbit/s and with shorter transaction (8+16)*3300=79 kbit/s. We can see that Standard I2C speed 100 kbit/s is to slow and more suitable is 400 kbit/s in the Fast-mode or 1 Mbit/s in Fast-mode Plus. ADS1015 can work with speed up to 3 Mbit/s.
